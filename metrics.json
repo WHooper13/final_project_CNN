@@ -1,0 +1,34 @@
+{
+  "winner": "custom_v2",
+  "rows": [
+    {
+      "name": "custom_v1",
+      "params": 620619,
+      "train_seconds": 139.86236453056335,
+      "test_loss": 2.2067548734832556,
+      "test_acc": 0.1967962507682852
+    },
+    {
+      "name": "custom_v2",
+      "params": 525899,
+      "train_seconds": 784.8372008800507,
+      "test_loss": 1.7655618754939646,
+      "test_acc": 0.37396281499692685
+    },
+    {
+      "name": "vgg_transfer",
+      "params": 27565899,
+      "train_seconds": 7783.649368047714,
+      "test_loss": 2.224575420501559,
+      "test_acc": 0.1958743085433313
+    },
+    {
+      "name": "vgg_finetune",
+      "params": 27565899,
+      "train_seconds": 2029.706024646759,
+      "test_loss": 2.2335930235487007,
+      "test_acc": 0.1958743085433313
+    }
+  ],
+  "device": "cpu"
+}
